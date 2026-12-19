@@ -1,7 +1,7 @@
 # Awesome Web Services
 
 A list of awesome open source that has been made available as a service 
-through [Open Source Cloud](https://app.osaas.io).
+through [Open Source Cloud](https://cloud.liivo.ai/).
 
 ## What is Open Source Cloud?
 
